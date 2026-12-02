@@ -4,12 +4,16 @@
 
 # Where the GPS Finally Gives Up
 
-A one-line entry for the [make.fun bounty](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62): the line a navigation device says out loud at the moment it gives up on you.
+The moment a sat-nav stops pretending it can save you — and says so out loud.
 
-## Run it
+## The line
 
-```sh
+> Right. You've ignored eleven turns, you're currently in a lake, and I have decided to stop caring. Good luck, honestly.
+
+## Running it
+
+```console
 python3 main.py
 ```
 
-It writes the line to `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt`) and prints it.
+It saves the line to `$OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and echoes it.
